@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRI - My Cart</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      background: #eef2f7;
+      color: #333;
+    }
+
+    header {
+      background: #34495e;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .cart-wrapper {
+      display: flex;
+      max-width: 1100px;
+      margin: 30px auto;
+      gap: 25px;
+      padding: 10px;
+    }
+
+    /* Left side: Cart items */
+    .cart-items {
+      flex: 2;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .cart-item:last-child {
+      border-bottom: none;
+    }
+
+    .cart-item img {
+      width: 90px;
+      height: 90px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .item-info {
+      flex: 1;
+      margin-left: 15px;
+    }
+
+    .item-info h4 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .item-info p {
+      margin: 0;
+      font-size: 14px;
+      color: #666;
+    }
+
+    .quantity-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .quantity-box button {
+      width: 28px;
+      height: 28px;
+      border: none;
+      background: #34495e;
+      color: #fff;
+      font-size: 18px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .quantity-box input {
+      width: 40px;
+      text-align: center;
+      border: 1px solid #ccc;
+      padding: 5px;
+      border-radius: 5px;
+    }
+
+    .item-price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #27ae60;
+      margin-left: 15px;
+    }
+
+    /* Right side: Summary */
+    .cart-summary {
+      flex: 1;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      height: fit-content;
+    }
+
+    .cart-summary h3 {
+      margin-top: 0;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .summary-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+
+    .summary-item.total {
+      font-weight: bold;
+      font-size: 18px;
+      border-top: 1px solid #ddd;
+      padding-top: 10px;
+      margin-top: 10px;
+    }
+
+    .checkout-btn {
+      width: 100%;
+      margin-top: 20px;
+      padding: 14px;
+      background: #27ae60;
+      color: #fff;
+      border: none;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .checkout-btn:hover {
+      background: #1f8a4b;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    🛒 SRI - My Cart
+  </header>
+
+  <div class="cart-wrapper">
+    
+    <!-- Left: Cart items -->
+    <div class="cart-items">
+      <div class="cart-item">
+        <img src="./assets/images/products/clothes-1.jpg" alt="Product">
+        <div class="item-info">
+          <h4>Product Name 1</h4>
+          <p>Short description here</p>
+        </div>
+        <div class="quantity-box">
+          <button>-</button>
+          <input type="text" value="1">
+          <button>+</button>
+        </div>
+        <div class="item-price">₹499</div>
+      </div>
+
+      <div class="cart-item">
+        <img src="./assets/images/products/watch-2.jpg" alt="Product">
+        <div class="item-info">
+          <h4>Product Name 2</h4>
+          <p>Short description here</p>
+        </div>
+        <div class="quantity-box">
+          <button>-</button>
+          <input type="text" value="2">
+          <button>+</button>
+        </div>
+        <div class="item-price">₹799</div>
+      </div>
+    </div>
+
+    <!-- Right: Cart summary -->
+    <div class="cart-summary">
+      <h3>Order Summary</h3>
+      <div class="summary-item">
+        <span>Subtotal</span>
+        <span>₹2,097</span>
+      </div>
+      <div class="summary-item">
+        <span>Shipping</span>
+        <span>₹50</span>
+      </div>
+      <div class="summary-item total">
+        <span>Total</span>
+        <span>₹2,147</span>
+      </div>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+  </div>
+
+</body>
+</html>
